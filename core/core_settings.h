@@ -1,3 +1,5 @@
+#pragma once
+
 #include "includer.h"
 
 class filter_byte

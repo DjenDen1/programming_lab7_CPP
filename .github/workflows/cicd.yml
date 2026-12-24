@@ -92,4 +92,5 @@ jobs:
             windows-artifact/bayan.exe
             linux-artifact/bayan
           body: |
-            Laboratory 4 Release v${{ github.run_number }}
+            Laboratory 7
+             Release v${{ github.run_number }}
